@@ -5666,14 +5666,14 @@
             "releases": {
                 "nodes": [
                     {
-                        "name": "Development Build",
-                        "publishedAt": "2026-07-19T06:58:14Z",
-                        "tagName": "bleeding-edge"
-                    },
-                    {
                         "name": "Really Bleeding Edge (v1.1 preview)",
                         "publishedAt": "2026-09-11T19:23:42Z",
                         "tagName": "wt4-bleeding-edge"
+                    },
+                    {
+                        "name": "Development Build",
+                        "publishedAt": "2026-07-19T06:58:14Z",
+                        "tagName": "bleeding-edge"
                     },
                     {
                         "name": "v1.0.14",
@@ -6068,6 +6068,11 @@
         "sandialabs/LoQS": {
             "releases": {
                 "nodes": [
+                    {
+                        "name": "v1.3.2",
+                        "publishedAt": "2026-12-05T07:00:58Z",
+                        "tagName": "v1.3.2"
+                    },
                     {
                         "name": "v1.3.1",
                         "publishedAt": "2026-11-12T00:50:33Z",
@@ -15893,6 +15898,11 @@
             "releases": {
                 "nodes": [
                     {
+                        "name": "stable_2026_12_04",
+                        "publishedAt": "2026-12-04T10:21:34Z",
+                        "tagName": "vstable_2026_12_04"
+                    },
+                    {
                         "name": "stable_2026_12_03",
                         "publishedAt": "2026-12-03T10:29:21Z",
                         "tagName": "vstable_2026_12_03"
@@ -15911,11 +15921,6 @@
                         "name": "stable_2026_11_30",
                         "publishedAt": "2026-11-30T17:01:47Z",
                         "tagName": "vstable_2026_11_30"
-                    },
-                    {
-                        "name": "stable_2026_11_29",
-                        "publishedAt": "2026-11-29T17:02:18Z",
-                        "tagName": "vstable_2026_11_29"
                     },
                     {
                         "name": "7.0.0",
