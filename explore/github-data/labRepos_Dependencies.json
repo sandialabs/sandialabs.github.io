@@ -77196,13 +77196,6 @@
                             "nodes": [
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "contourpy",
-                                    "repository": {
-                                        "nameWithOwner": "contourpy/contourpy"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
                                     "packageName": "coolprop",
                                     "repository": {
                                         "nameWithOwner": "CoolProp/CoolProp"
@@ -77228,6 +77221,34 @@
                                     "repository": {
                                         "nameWithOwner": "scipy/scipy"
                                     }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "sphinx",
+                                    "repository": {
+                                        "nameWithOwner": "sphinx-doc/sphinx"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "sphinx-design",
+                                    "repository": {
+                                        "nameWithOwner": "executablebooks/sphinx-design"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "sphinx-rtd-theme",
+                                    "repository": {
+                                        "nameWithOwner": "readthedocs/sphinx_rtd_theme"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "sphinxcontrib-bibtex",
+                                    "repository": {
+                                        "nameWithOwner": "mcmtroffaes/sphinxcontrib-bibtex"
+                                    }
                                 }
                             ]
                         }
@@ -77237,9 +77258,23 @@
                             "nodes": [
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "hyram",
+                                    "packageName": "coolprop",
                                     "repository": {
-                                        "nameWithOwner": "sandialabs/hyram"
+                                        "nameWithOwner": "CoolProp/CoolProp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "coverage",
+                                    "repository": {
+                                        "nameWithOwner": "coveragepy/coveragepy"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "matplotlib",
+                                    "repository": {
+                                        "nameWithOwner": "matplotlib/matplotlib"
                                     }
                                 },
                                 {
@@ -77251,8 +77286,60 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "pillow",
+                                    "repository": {
+                                        "nameWithOwner": "python-pillow/Pillow"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pyinstaller",
+                                    "repository": {
+                                        "nameWithOwner": "pyinstaller/pyinstaller"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pyinstaller-hooks-contrib",
+                                    "repository": {
+                                        "nameWithOwner": "pyinstaller/pyinstaller-hooks-contrib"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "pyside6",
                                     "repository": null
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pyside6-addons",
+                                    "repository": null
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pyside6-essentials",
+                                    "repository": null
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pytest",
+                                    "repository": {
+                                        "nameWithOwner": "pytest-dev/pytest"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pytest-cov",
+                                    "repository": {
+                                        "nameWithOwner": "pytest-dev/pytest-cov"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "python-dateutil",
+                                    "repository": {
+                                        "nameWithOwner": "dateutil/dateutil"
+                                    }
                                 },
                                 {
                                     "packageManager": "PIP",
@@ -77260,6 +77347,11 @@
                                     "repository": {
                                         "nameWithOwner": "scipy/scipy"
                                     }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "shiboken6",
+                                    "repository": null
                                 }
                             ]
                         }
@@ -77342,6 +77434,92 @@
                                     "packageManager": "PIP",
                                     "packageName": "shiboken6",
                                     "repository": null
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "coolprop",
+                                    "repository": {
+                                        "nameWithOwner": "CoolProp/CoolProp"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "matplotlib",
+                                    "repository": {
+                                        "nameWithOwner": "matplotlib/matplotlib"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "hyram",
+                                    "repository": {
+                                        "nameWithOwner": "sandialabs/hyram"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "numpy",
+                                    "repository": {
+                                        "nameWithOwner": "numpy/numpy"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pyside6",
+                                    "repository": null
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "scipy",
+                                    "repository": {
+                                        "nameWithOwner": "scipy/scipy"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/checkout",
+                                    "repository": {
+                                        "nameWithOwner": "actions/checkout"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/setup-python",
+                                    "repository": {
+                                        "nameWithOwner": "actions/setup-python"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/upload-artifact",
+                                    "repository": {
+                                        "nameWithOwner": "actions/upload-artifact"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "peaceiris/actions-gh-pages",
+                                    "repository": {
+                                        "nameWithOwner": "peaceiris/actions-gh-pages"
+                                    }
                                 }
                             ]
                         }
@@ -81018,7 +81196,9 @@
                                 {
                                     "packageManager": "PIP",
                                     "packageName": "onnxruntime",
-                                    "repository": null
+                                    "repository": {
+                                        "nameWithOwner": "microsoft/onnxruntime"
+                                    }
                                 },
                                 {
                                     "packageManager": "PIP",
@@ -99829,7 +100009,9 @@
                                 {
                                     "packageManager": "RUBYGEMS",
                                     "packageName": "securerandom",
-                                    "repository": null
+                                    "repository": {
+                                        "nameWithOwner": "ruby/securerandom"
+                                    }
                                 },
                                 {
                                     "packageManager": "RUBYGEMS",
