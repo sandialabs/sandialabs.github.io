@@ -6246,13 +6246,6 @@
                                 },
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "sphinx-autodoc2",
-                                    "repository": {
-                                        "nameWithOwner": "sphinx-extensions2/sphinx-autodoc2"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
                                     "packageName": "sphinx-book-theme",
                                     "repository": {
                                         "nameWithOwner": "executablebooks/sphinx-book-theme"
@@ -56077,6 +56070,13 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "pdoc3",
+                                    "repository": {
+                                        "nameWithOwner": "pdoc3/pdoc"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "pythonnet",
                                     "repository": {
                                         "nameWithOwner": "pythonnet/pythonnet"
@@ -56108,6 +56108,13 @@
                                     "packageName": "seaborn",
                                     "repository": {
                                         "nameWithOwner": "mwaskom/seaborn"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "setuptools",
+                                    "repository": {
+                                        "nameWithOwner": "pypa/setuptools"
                                     }
                                 },
                                 {
@@ -56160,9 +56167,86 @@
                             "nodes": [
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "pdoc3",
+                                    "packageName": "jsonschema",
                                     "repository": {
-                                        "nameWithOwner": "pdoc3/pdoc"
+                                        "nameWithOwner": "python-jsonschema/jsonschema"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "matplotlib",
+                                    "repository": {
+                                        "nameWithOwner": "matplotlib/matplotlib"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "numpy",
+                                    "repository": {
+                                        "nameWithOwner": "numpy/numpy"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pandas",
+                                    "repository": {
+                                        "nameWithOwner": "pandas-dev/pandas"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pythonnet",
+                                    "repository": {
+                                        "nameWithOwner": "pythonnet/pythonnet"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pyyaml",
+                                    "repository": {
+                                        "nameWithOwner": "yaml/pyyaml"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "scikit-learn",
+                                    "repository": {
+                                        "nameWithOwner": "scikit-learn/scikit-learn"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "scipy",
+                                    "repository": {
+                                        "nameWithOwner": "scipy/scipy"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "seaborn",
+                                    "repository": {
+                                        "nameWithOwner": "mwaskom/seaborn"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "tables",
+                                    "repository": {
+                                        "nameWithOwner": "PyTables/PyTables"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "tqdm",
+                                    "repository": {
+                                        "nameWithOwner": "tqdm/tqdm"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "typeguard",
+                                    "repository": {
+                                        "nameWithOwner": "agronholm/typeguard"
                                     }
                                 }
                             ]
@@ -108970,9 +109054,7 @@
                                 {
                                     "packageManager": "RUBYGEMS",
                                     "packageName": "securerandom",
-                                    "repository": {
-                                        "nameWithOwner": "ruby/securerandom"
-                                    }
+                                    "repository": null
                                 },
                                 {
                                     "packageManager": "RUBYGEMS",
@@ -131830,6 +131912,24 @@
                     },
                     {
                         "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "pybind11",
+                                    "repository": {
+                                        "nameWithOwner": "pybind/pybind11"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "scikit-build-core",
+                                    "repository": null
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
                             "nodes": []
                         }
                     },
@@ -132307,19 +132407,6 @@
                                     "packageManager": "PIP",
                                     "packageName": "manager-",
                                     "repository": null
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "dependencies": {
-                            "nodes": [
-                                {
-                                    "packageManager": "PIP",
-                                    "packageName": "numpy",
-                                    "repository": {
-                                        "nameWithOwner": "numpy/numpy"
-                                    }
                                 }
                             ]
                         }
