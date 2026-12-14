@@ -15866,11 +15866,6 @@
                     },
                     {
                         "dependencies": {
-                            "nodes": []
-                        }
-                    },
-                    {
-                        "dependencies": {
                             "nodes": [
                                 {
                                     "packageManager": "ACTIONS",
@@ -16314,11 +16309,6 @@
                     },
                     {
                         "dependencies": {
-                            "nodes": []
-                        }
-                    },
-                    {
-                        "dependencies": {
                             "nodes": [
                                 {
                                     "packageManager": "ACTIONS",
@@ -16367,11 +16357,6 @@
                                     }
                                 }
                             ]
-                        }
-                    },
-                    {
-                        "dependencies": {
-                            "nodes": []
                         }
                     },
                     {
@@ -73229,13 +73214,6 @@
                                 },
                                 {
                                     "packageManager": "PIP",
-                                    "packageName": "grpcio-tools",
-                                    "repository": {
-                                        "nameWithOwner": "grpc/grpc"
-                                    }
-                                },
-                                {
-                                    "packageManager": "PIP",
                                     "packageName": "jinja2",
                                     "repository": {
                                         "nameWithOwner": "pallets/jinja"
@@ -73504,6 +73482,33 @@
                                     "packageName": "amannn/action-semantic-pull-request",
                                     "repository": {
                                         "nameWithOwner": "amannn/action-semantic-pull-request"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/checkout",
+                                    "repository": {
+                                        "nameWithOwner": "actions/checkout"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/setup-python",
+                                    "repository": {
+                                        "nameWithOwner": "actions/setup-python"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "sandialabs/firewheel_ci/.github/actions/prepare-tox",
+                                    "repository": {
+                                        "nameWithOwner": "sandialabs/firewheel_ci"
                                     }
                                 }
                             ]
@@ -117771,9 +117776,23 @@
                                 },
                                 {
                                     "packageManager": "PIP",
+                                    "packageName": "filelock",
+                                    "repository": {
+                                        "nameWithOwner": "tox-dev/filelock"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
                                     "packageName": "litellm",
                                     "repository": {
                                         "nameWithOwner": "BerriAI/litellm"
+                                    }
+                                },
+                                {
+                                    "packageManager": "PIP",
+                                    "packageName": "lxml-html-clean",
+                                    "repository": {
+                                        "nameWithOwner": "fedora-python/lxml_html_clean"
                                     }
                                 },
                                 {
@@ -123303,6 +123322,33 @@
                                     "packageName": "ossf/scorecard-action",
                                     "repository": {
                                         "nameWithOwner": "ossf/scorecard-action"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "dependencies": {
+                            "nodes": [
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/checkout",
+                                    "repository": {
+                                        "nameWithOwner": "actions/checkout"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "actions/create-github-app-token",
+                                    "repository": {
+                                        "nameWithOwner": "actions/create-github-app-token"
+                                    }
+                                },
+                                {
+                                    "packageManager": "ACTIONS",
+                                    "packageName": "peter-evans/create-pull-request",
+                                    "repository": {
+                                        "nameWithOwner": "peter-evans/create-pull-request"
                                     }
                                 }
                             ]
